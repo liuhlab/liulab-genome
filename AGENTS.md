@@ -78,6 +78,9 @@ mechanises it.**
   for a small `_helper`.
 - **Errors are actionable:** say what was wrong and what the caller should do, with a specific
   exception type, never a bare `Exception`.
+- **The lab data root is looked up, never asked.** `LIULAB_DATA` names it; unset, the first existing
+  path in `DEFAULT_LIULAB_DATA_PATHS` (`src/genome/store/data_dir.py`) is the agreed root on each lab
+  cluster, and the assemblies already prepared there are under its `genome/`.
 - **Side effects live at each context's own edge** — `assembly/`, `annotation/`, `store/`,
   `external.py`, `cli.py` — never in the pure core, which is `region.py` and `seq.py`.
 - **Name the idea, never the number.** No rule number and no document section number anywhere outside
