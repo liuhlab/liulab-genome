@@ -88,7 +88,7 @@ annotations and indexes go with it, for when the shared root is full or slow.
 Yeast is the quickest thing to try this on. Its FASTA is 3.8 MB compressed, and the whole
 walkthrough below finishes in about a minute.
 
-`genome assembly list` is the first thing to run. It names the eight assemblies the
+`genome assembly list` is the first thing to run. It names the fifteen assemblies the
 shipped metadata table lists, `sacCer3` among them, and says which are already prepared on
 this machine — including any this table does not list. It downloads nothing:
 
@@ -103,6 +103,13 @@ assemblies in /Users/hanqing/liulab_data/genome
   ce11          registered               Caenorhabditis elegans WBcel235
   ecHT115       offered, not registered  Escherichia coli HT115 ASM435494v1
   ce11_ecHT115  offered, not registered
+  GRCr8         offered, not registered  Rattus norvegicus GRCr8
+  BDGP6         offered, not registered  Drosophila melanogaster Release 6 plus ISO1 MT
+  GRCz13ab      offered, not registered  Danio rerio GRCz13ab
+  TAIR10        offered, not registered  Arabidopsis thaliana TAIR10.1
+  calJac240     offered, not registered  Callithrix jacchus calJac240_pri
+  T2TMMU8       offered, not registered  Macaca mulatta T2T-MMU8v2.0
+  mPanTro3      offered, not registered  Pan troglodytes NHGRI_mPanTro3-v2.1_pri
 registered here: 2 — prepare another with `genome assembly register <name>`, or re-check one with `genome assembly verify <name>`
 an assembly the table does not list registers too, from the UCSC golden path — with no pinned checksum behind it
 ```

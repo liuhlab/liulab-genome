@@ -6,10 +6,10 @@ mm10	gencode_vM25	GENCODE	M25	https://ftp.ebi.ac.uk/pub/databases/gencode/Gencod
 sacCer3	ensgene_v101	UCSC	ensGene.v101	https://hgdownload.soe.ucsc.edu/goldenPath/sacCer3/bigZips/genes/sacCer3.ensGene.gtf.gz	d3f33fbf97deef26e2495f709f1c5bb2e2e1bf1ce71fb80758c2c9de42ad7026	yes
 ce11	wormbase_ws298	WormBase	WS298	https://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS298/species/c_elegans/PRJNA13758/c_elegans.PRJNA13758.WS298.canonical_geneset.gtf.gz	f6e4569453a80908e1182039e9af5fc0184d2607db582e57788e979b40b8ca81	yes
 ecHT115	refseq_rs_2025_06_26	RefSeq	RS_2025_06_26	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/354/945/GCF_004354945.1_ASM435494v1/GCF_004354945.1_ASM435494v1_genomic.gtf.gz	93cd06228e2285a6014ff034ebdc39ea8e03b04ecf7b56cf1e666b482ce03852	yes
-GRCr8	ensembl_v116	Ensembl	116	https://ftp.ensembl.org/pub/release-116/gtf/rattus_norvegicus/Rattus_norvegicus.GRCr8.116.gtf.gz		yes
-BDGP6	flybase_r6_69	FlyBase	r6.69	https://s3ftp.flybase.org/genomes/dmel/dmel_r6.69_FB2026_03/gtf/dmel-all-r6.69.gtf.gz		yes
-GRCz13ab	ensembl_2026_09	Ensembl	2026_09	https://ftp.ebi.ac.uk/pub/ensemblorganisms/GCA/052/040/795/2/ensembl/2026_09/geneset/genes.gtf.gz		yes
-TAIR10	araport11_20241001	TAIR	Araport11_20241001	https://www.arabidopsis.org/api/download-files/download?filePath=Genes/Araport11_genome_release/Araport11_GTF_genes_transposons.20241001.gtf.gz		yes
-calJac240	refseq_rs_2025_12	RefSeq	RS_2025_12	https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9483/GCF_049354715.1-RS_2025_12/GCF_049354715.1_calJac240_pri_genomic.gtf.gz		yes
-T2TMMU8	refseq_rs_2025_08	RefSeq	RS_2025_08	https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9544/GCF_049350105.2-RS_2025_08/GCF_049350105.2_T2T-MMU8v2.0_genomic.gtf.gz		yes
-mPanTro3	ensembl_2025_05	Ensembl	2025_05	https://ftp.ebi.ac.uk/pub/ensemblorganisms/GCA/028/858/775/3/ensembl/2025_05/geneset/genes.gtf.gz		yes
+GRCr8	ensembl_v116	Ensembl	116	https://ftp.ensembl.org/pub/release-116/gtf/rattus_norvegicus/Rattus_norvegicus.GRCr8.116.gtf.gz	5eefc1cb640cf6db78912ec8132654565d951e88d3dc511ecab5a7ec5555bf20	yes
+BDGP6	flybase_r6_69	FlyBase	r6.69	https://s3ftp.flybase.org/genomes/dmel/dmel_r6.69_FB2026_03/gtf/dmel-all-r6.69.gtf.gz	db8b6165b3e6b5bff554d392a04aa51ad502470f344d0b859db29739fe33c3f4	yes
+GRCz13ab	ensembl_2026_09	Ensembl	2026_09	https://ftp.ebi.ac.uk/pub/ensemblorganisms/GCA/052/040/795/2/ensembl/2026_09/geneset/genes.gtf.gz	2c831b7c0386491e990664ddaf676cf30c9172ba7d2ce7fd4730035aae3392a0	yes
+TAIR10	araport11_20241001	TAIR	Araport11_20241001	https://www.arabidopsis.org/api/download-files/download?filePath=Genes/Araport11_genome_release/Araport11_GTF_genes_transposons.20241001.gtf.gz	7c3731caf315ecdd52ac35ac3567caafea43b48ac0cae9f05ad702c5b5fc4d57	yes
+calJac240	refseq_rs_2025_12	RefSeq	RS_2025_12	https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9483/GCF_049354715.1-RS_2025_12/GCF_049354715.1_calJac240_pri_genomic.gtf.gz	1972ab63eaa851c50f0fa6669833b0045999824dece0228cd8d866d9a9e60f24	yes
+T2TMMU8	refseq_rs_2025_08	RefSeq	RS_2025_08	https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9544/GCF_049350105.2-RS_2025_08/GCF_049350105.2_T2T-MMU8v2.0_genomic.gtf.gz	1416e1603b0d633ad7ddb89cf7e817ecbdab8153057229236b7764b5b7457032	yes
+mPanTro3	ensembl_2025_05	Ensembl	2025_05	https://ftp.ebi.ac.uk/pub/ensemblorganisms/GCA/028/858/775/3/ensembl/2025_05/geneset/genes.gtf.gz	289246f86977c4554b573190de0c2304a854d61b0899fb7600d9e6c102fa4277	yes
