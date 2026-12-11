@@ -40,9 +40,12 @@ from genome.annotation.metadata import annotation_table
 #: decision rather than an annotation that silently cannot answer.
 _WITHOUT_A_CURATED_LIST: tuple[str, ...] = (
     "araport11_20241001",
+    "ensembl_2025_05",
     "ensembl_2026_09",
     "ensembl_v116",
     "flybase_r6_69",
+    "refseq_rs_2025_08",
+    "refseq_rs_2025_12",
 )
 
 #: The one category every shipped list declares. Not a vocabulary — the rest differ per
