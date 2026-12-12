@@ -213,12 +213,13 @@ def test_shipped_rows_parse_types_pin_provenance_and_bound_introns_where_backed(
     # from and what they hash to. The URL's file name is the source's business, not the
     # assembly's — ce11 is pinned to WormBase, whose names carry the bioproject and
     # release rather than the assembly, and ecHT115 to NCBI, which spells it .fna.gz.
+    # Ensembl's accession-keyed platform ships blocked gzip as .fa.bgz, which gunzips alike.
     assert _SHIPPED_DOWNLOADS
     for assembly in _SHIPPED_DOWNLOADS:
         record = lookup_assembly(assembly)
         assert record is not None
         assert record.source_url is not None
-        assert record.source_url.endswith(".gz")
+        assert record.source_url.endswith((".gz", ".bgz"))
         assert record.sha256 is not None
         assert len(record.sha256) == 64
 

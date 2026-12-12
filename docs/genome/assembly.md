@@ -16,7 +16,7 @@ Reading bases out of a prepared assembly is on [Sequences and regions](sequences
 
 ## Which assemblies you can name
 
-The shipped metadata table lists eight assemblies. Each row pins the URL its FASTA comes
+The shipped metadata table lists fifteen assemblies. Each row pins the URL its FASTA comes
 from and the sha256 that download is checked against. `genome assembly list` prints them
 beside what this machine already holds, and downloads nothing to do it:
 
@@ -31,6 +31,13 @@ assemblies in /Users/hanqing/liulab_data/genome
   ce11          registered               Caenorhabditis elegans WBcel235
   ecHT115       offered, not registered  Escherichia coli HT115 ASM435494v1
   ce11_ecHT115  offered, not registered
+  GRCr8         offered, not registered  Rattus norvegicus GRCr8
+  BDGP6         offered, not registered  Drosophila melanogaster Release 6 plus ISO1 MT
+  GRCz13ab      offered, not registered  Danio rerio GRCz13ab
+  TAIR10        offered, not registered  Arabidopsis thaliana TAIR10.1
+  calJac240     offered, not registered  Callithrix jacchus calJac240_pri
+  T2TMMU8       offered, not registered  Macaca mulatta T2T-MMU8v2.0
+  mPanTro3      offered, not registered  Pan troglodytes NHGRI_mPanTro3-v2.1_pri
 registered here: 2 — prepare another with `genome assembly register <name>`, or re-check one with `genome assembly verify <name>`
 an assembly the table does not list registers too, from the UCSC golden path — with no pinned checksum behind it
 ```

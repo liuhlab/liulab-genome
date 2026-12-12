@@ -10,6 +10,15 @@ and this project adheres to [Calendar Versioning](https://calver.org/) using
 
 ### Added
 
+- **Seven more model organisms in the shipped tables**, each with one default gene
+  annotation: rat `GRCr8` (Ensembl 116), fruit fly `BDGP6` (FlyBase r6.69), zebrafish
+  `GRCz13ab` (Ensembl 2026_09), *Arabidopsis* `TAIR10` (TAIR Araport11), marmoset
+  `calJac240` (RefSeq RS_2025_12), rhesus macaque `T2TMMU8` (RefSeq RS_2025_08) and
+  chimpanzee `mPanTro3` (Ensembl 2025_05). Each FASTA comes from its annotation's own
+  provider, so the GTF's chromosome names are the FASTA's. None ships a curated gene list,
+  so a gene-category query on them raises rather than answering empty. The macaque
+  assembly carries no mitochondrion.
+
 - **`genome assembly files`, and the `registered_assembly()` behind it.** They print where a
   registered assembly's FASTA, `.fai`, `.2bit` and `chrom.sizes` are, as absolute paths,
   without opening a `Genome`, which registers a name that is not here. **They never prepare

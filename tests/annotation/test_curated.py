@@ -38,7 +38,15 @@ from genome.annotation.metadata import annotation_table
 #: Annotations the shipped table lists that deliberately ship no curated gene list.
 #: Empty, and that is the point: adding a table row without a list is then a visible
 #: decision rather than an annotation that silently cannot answer.
-_WITHOUT_A_CURATED_LIST: tuple[str, ...] = ()
+_WITHOUT_A_CURATED_LIST: tuple[str, ...] = (
+    "araport11_20241001",
+    "ensembl_2025_05",
+    "ensembl_2026_09",
+    "ensembl_v116",
+    "flybase_r6_69",
+    "refseq_rs_2025_08",
+    "refseq_rs_2025_12",
+)
 
 #: The one category every shipped list declares. Not a vocabulary — the rest differ per
 #: annotation and are read off the files — but rRNA is what #111 was opened for, so an
