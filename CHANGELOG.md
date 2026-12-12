@@ -10,6 +10,9 @@ and this project adheres to [Calendar Versioning](https://calver.org/) using
 
 ### Added
 
+- **A how-to page for registering every shipped assembly on a cluster**: all assemblies
+  in parallel, each followed by its default annotation, with retries and a rerun that
+  skips finished steps, plus the disk each new assembly takes.
 - **Seven more model organisms in the shipped tables**, each with one default gene
   annotation: rat `GRCr8` (Ensembl 116), fruit fly `BDGP6` (FlyBase r6.69), zebrafish
   `GRCz13ab` (Ensembl 2026_09), *Arabidopsis* `TAIR10` (TAIR Araport11), marmoset

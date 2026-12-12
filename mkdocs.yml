@@ -73,6 +73,7 @@ nav:
       - Sequences and regions: genome/sequences.md
       - Annotations: genome/annotations.md
       - Aligner indexes: genome/aligner.md
+      - Register on a cluster: genome/reproduce.md
   - Topics:
       - Overview: topics/index.md
       - Transcription factors: topics/transcription-factors.md
